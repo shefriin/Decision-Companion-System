@@ -1,0 +1,51 @@
+destination,state,region,avg_daily_budget,travel_accessibility,safety_index,crowd_index,nature_score,heritage_score,nightlife_score,adventure_score,spiritual_score,family_friendly_score,best_season_score
+Manali,Himachal Pradesh,North,2500,7,8,7,9,6,5,9,4,8,8
+Leh,Ladakh,North,3500,5,8,6,10,6,3,10,5,7,7
+Rishikesh,Uttarakhand,North,2000,7,9,6,8,6,4,8,8,8,8
+Jaipur,Rajasthan,North,2200,9,8,8,5,9,6,5,6,9,9
+Udaipur,Rajasthan,North,2500,8,8,7,6,9,6,5,6,9,9
+Agra,Uttar Pradesh,North,2000,9,7,9,4,10,4,3,5,8,8
+Varanasi,Uttar Pradesh,North,1800,8,7,8,5,8,3,3,10,7,8
+Amritsar,Punjab,North,2000,8,8,7,5,7,5,4,9,8,9
+Shimla,Himachal Pradesh,North,2300,8,8,8,8,7,5,6,5,8,8
+Dharamshala,Himachal Pradesh,North,2200,6,9,6,9,6,3,7,7,8,8
+Munnar,Kerala,South,1800,6,9,6,10,5,3,7,4,9,9
+Alleppey,Kerala,South,2000,7,9,7,9,6,4,5,5,9,9
+Wayanad,Kerala,South,1800,6,9,5,9,5,3,8,4,9,9
+Coorg,Karnataka,South,2000,7,9,6,9,5,4,7,4,9,9
+Hampi,Karnataka,South,1800,6,8,6,7,10,3,6,6,8,9
+Gokarna,Karnataka,South,2000,6,8,7,8,6,6,6,5,8,9
+Ooty,Tamil Nadu,South,2200,8,9,8,9,6,4,6,4,9,9
+Kodaikanal,Tamil Nadu,South,2200,7,9,7,9,6,4,6,4,9,9
+Rameswaram,Tamil Nadu,South,1800,6,8,6,6,7,2,3,10,8,8
+Pondicherry,Puducherry,South,2500,8,9,8,7,6,7,4,5,9,9
+Hyderabad,Telangana,South,2500,9,8,8,5,8,8,4,6,9,9
+Tirupati,Andhra Pradesh,South,1800,7,8,8,5,6,2,3,10,8,8
+Goa,Goa,West,3000,9,7,9,8,6,10,6,5,8,9
+Mumbai,Maharashtra,West,4000,10,7,10,4,7,10,3,4,8,9
+Pune,Maharashtra,West,3000,9,8,7,6,7,8,4,5,8,9
+Mahabaleshwar,Maharashtra,West,2200,7,9,7,9,6,4,6,4,9,9
+Rann of Kutch,Gujarat,West,2500,6,8,5,8,7,3,5,4,8,9
+Ahmedabad,Gujarat,West,2500,9,8,7,4,8,6,3,6,8,9
+Mount Abu,Rajasthan,West,2200,7,8,7,8,7,4,5,5,8,9
+Dwarka,Gujarat,West,2000,6,8,6,6,8,2,3,10,8,8
+Darjeeling,West Bengal,East,2200,7,8,7,9,6,4,6,5,8,8
+Gangtok,Sikkim,East,2500,6,9,6,9,6,3,8,5,8,8
+Puri,Odisha,East,2000,7,8,8,8,7,4,4,8,9,9
+Bhubaneswar,Odisha,East,2000,8,8,6,5,8,4,3,7,8,9
+Kolkata,West Bengal,East,2500,9,7,9,4,9,7,3,6,8,9
+Sundarbans,West Bengal,East,2500,5,7,4,10,5,1,8,4,7,8
+Gaya,Bihar,East,1800,6,7,6,4,8,2,3,9,7,8
+Patna,Bihar,East,2000,8,7,7,4,7,4,3,6,7,8
+Shillong,Meghalaya,Northeast,2200,6,9,5,9,6,4,7,5,8,8
+Cherrapunji,Meghalaya,Northeast,2000,5,9,5,10,5,2,7,4,8,8
+Tawang,Arunachal Pradesh,Northeast,3000,4,9,4,10,6,1,8,6,7,7
+Kaziranga,Assam,Northeast,2500,6,8,5,9,5,1,9,4,8,8
+Ziro,Arunachal Pradesh,Northeast,2500,4,9,4,9,5,2,7,4,8,7
+Aizawl,Mizoram,Northeast,2200,5,9,4,8,5,3,6,4,8,8
+Imphal,Manipur,Northeast,2200,5,8,5,8,6,3,6,5,8,8
+Khajuraho,Madhya Pradesh,Central,2200,6,8,6,5,10,3,3,6,8,9
+Orchha,Madhya Pradesh,Central,2000,6,9,5,6,9,2,4,6,8,9
+Pachmarhi,Madhya Pradesh,Central,2000,6,9,5,9,6,2,7,4,9,9
+Raipur,Chhattisgarh,Central,2000,8,7,6,5,6,4,3,6,7,8
+Kanha,Madhya Pradesh,Central,2500,5,9,4,10,4,1,9,4,9,8
